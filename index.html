@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Surprise for You ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="site-shell">
+    <!-- PAGE 1: WELCOME -->
+    <section class="page active" id="page1">
+      <div class="welcome-layout">
+        <div class="portrait-frame">
+     
+          <img src="C:\Users\Roshmita\Downloads\RISHITA SAHA\images\sister-photo.jpg.jpeg" alt="A favourite picture of us">
+          <div class="photo-placeholder">YOUR<br>PHOTO<br>HERE ♡</div>
+        </div>
+        <div class="welcome-copy">
+          <p class="eyebrow">A little birthday surprise</p>
+          <h1>I have a little surprise for you!</h1>
+          <p class="script">Wanna see it??</p>
+          <div class="button-row">
+            <button class="pill" onclick="goTo('page3')">Yes ♡</button>
+            <button class="pill" onclick="goTo('page2')">No</button>
+          </div>
+        </div>
+      </div>
+      <p class="tiny-note">MADE WITH LOVE, JUST FOR YOU</p>
+    </section>
+
+    <!-- PAGE 2: WRONG ANSWER -->
+    <section class="page polka" id="page2">
+      <p class="script big">WRONG ANSWER!!!</p>
+      <h2>You have exactly <span id="countdown">3</span> seconds to reconsider.</h2>
+      <div class="silly-cat" aria-label="Silly cat">🐱</div>
+      <button class="pill" onclick="goTo('page1')">Try again</button>
+    </section>
+
+    <!-- PAGE 3: LETTER -->
+    <section class="page polka" id="page3">
+      <div class="letter-layout">
+        <div class="letter-photo scrapbook-photo">
+          <img src="C:\Users\Roshmita\Downloads\RISHITA SAHA\images\2nd page.jpeg" alt="Our favourite memory">
+          <div class="photo-placeholder">ADD A<br>PHOTO ♡</div>
+          <span class="bow">🎀</span>
+        </div>
+        <article class="letter-paper">
+          <p class="letter-to">To my favourite person, ♡</p>
+          <p>
+            HAPPYYY BIRTHDAY MERI PYARI PYARI KUCHUPUCHU ♡♡♡♡♡♡!!
+          </p>
+          <p>
+            I hope all your wishes and dreams come true jaate tui amake bhalo bhalo jaye-gaye
+            ghurte niye jete parish and bhalo bhalo khabar khawate parish.Also ei bhabei bhalo 
+            ranna kore amake khawate thakbi.
+          </p>
+          <p>
+           Ami jani tor matha ta ektu crack ache and tui majhe majhei khepe jash(especially
+           shokal bela ghum theke uthe) but that's what makes you my sister,ROSHMITA SAHA.
+           Tui majhe modhe amar maa yer moton behave korish ami tokhn irritated face korleo 
+           deep down it shows how much u care about me.And tuio janish jeye tui koto bhalo
+           didi(not only bcz tui amake BTS er album diyechis but for all the other reasons)
+           and tai amar shob bondhu amake niye jealous...HEH! HEH!          
+          </p>
+          <p>
+            Ei rokomi thakish hadha pagol ar adha shusto...puro puri pagol hoye gele
+            chaap ache.And TARATARI AKTA BF JOGAR KOR...dhekbi tahole your each day will
+            become special and sokal,sondhe,raat, diner shob somoye bhalo lagche....HA! HA!.
+          </p>
+          <p class="letter-signoff">Happy birthday, my lovely sisterrrrrr!<br>So glad you were born. ♡</p>
+        </article>
+      </div>
+      <button class="text-link back-link" onclick="goTo('page1')">Back &gt;&gt;</button>
+      <button class="text-link next-link" onclick="goTo('page4')">Next &gt;&gt;</button>
+    </section>
+
+    <!-- PAGE 4: GIFTS -->
+    <section class="page polka" id="page4">
+      <h1 class="script page-heading">GIFTS FOR YOU!!</h1>
+      <p class="subheading">A little something, just because ♡</p>
+      <div class="gift-row">
+        <button class="gift" onclick="openGift(0)" aria-label="Open gift one">
+          <span>🎁</span><small>Gift 1</small>
+        </button>
+        <button class="gift" onclick="openGift(1)" aria-label="Open gift two">
+          <span>🎁</span><small>Gift 2</small>
+        </button>
+        <button class="gift" onclick="openGift(2)" aria-label="Open gift three">
+          <span>🎁</span><small>Gift 3</small>
+        </button>
+      </div>
+      <p class="script gift-instruction">Click any gift to open</p>
+      <div class="gift-message" id="giftMessage" role="status"></div>
+      <button class="text-link back-link" onclick="goTo('page3')">Back &gt;&gt;</button>
+      <button class="text-link next-link" onclick="goTo('page5')">Next &gt;&gt;</button>
+    </section>
+
+    <!-- PAGE 5: MEMORIES -->
+    <section class="page memories-page" id="page5">
+      <h1 class="cutout-title">MEMORIES</h1>
+      <div class="clothesline">
+        <div class="memory-photo tilt-left">
+          <img src="C:\Users\Roshmita\Downloads\RISHITA SAHA\images\memory 1.jpeg" alt="Memory one">
+          <div class="photo-placeholder">PHOTO 1</div><span class="peg"></span>
+        </div>
+        <div class="memory-photo tilt-right">
+          <img src="C:\Users\Roshmita\Downloads\RISHITA SAHA\images\memory 2.jpeg" alt="Memory two">
+          <div class="photo-placeholder">PHOTO 2</div><span class="peg"></span>
+        </div>
+        <div class="memory-photo tilt-left">
+          <img src="C:\Users\Roshmita\Downloads\RISHITA SAHA\images\memory 3.jpeg" alt="Memory three">
+          <div class="photo-placeholder">PHOTO 3</div><span class="peg"></span>
+        </div>
+        <div class="memory-photo tilt-right">
+          <img src="C:\Users\Roshmita\Downloads\RISHITA SAHA\images\memory 4.jpeg" alt="Memory four">
+          <div class="photo-placeholder">PHOTO 4</div><span class="peg"></span>
+        </div>
+      </div>
+      <p class="script memories-caption">US TOGETHERR ♡</p>
+      <button class="text-link next-link" onclick="goTo('page6')">Next &gt;&gt;</button>
+      <button class="text-link back-link" onclick="goTo('page4')">Back &gt;&gt;</button>
+    </section>
+
+    <!-- PAGE 6: HAPPY BIRTHDAY -->
+    <section class="page birthday-page" id="page6">
+      <div class="star star-one">✦</div><div class="star star-two">✧</div>
+      <p class="cutout-title birthday-title">HAPPY</p>
+      <div class="camera">
+        <div class="camera-top"></div>
+        <div class="camera-lens"></div>
+        <div class="camera-screen">
+          <img src="C:\Users\Roshmita\Downloads\RISHITA SAHA\images\last page.jpeg" alt="Birthday girl">
+          <div class="photo-placeholder">YOUR<br>PHOTO</div>
+        </div>
+          <div class="camera-flash"></div>
+      </div>
+      <p class="cutout-title birthday-title">BIRTHDAY</p>
+      <button class="text-link back-link" onclick="goTo('page5')">Back &gt;&gt;</button>
+      <button class="text-link next-link" onclick="goTo('page7')">Next &gt;&gt;</button>
+    </section>
+
+    <!-- PAGE 7: FINAL MESSAGE -->
+    <section class="page polka final-page" id="page7">
+      <div class="final-paper">
+        <span class="flower">✿</span>
+        <p>No matter how many birthdays pass, you'll always have someone cheering a little too loudly for you. ♡</p>
+        <span class="paper-star">✦</span>
+      </div>
+      <p class="script final-signoff">With all my love, always ♡</p>
+      <button class="text-link restart-link" onclick="goTo('page1')">Restart ↻</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
